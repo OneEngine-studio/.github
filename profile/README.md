@@ -2,7 +2,7 @@
 
 # OneEngine Studio
 
-### Next-Gen Game Engineering • Full-Stack Web Development • Cloud-Native K8s & DevOps
+### GAME DESIGN AND ENGINEERING 
 
 [![Engine](https://img.shields.io/badge/Game%20Engine-Unity%202023%20HDRP-black?style=for-the-badge&logo=unity)](https://unity.com/)
 [![Web Dev](https://img.shields.io/badge/Web%20Dev-React%20%7C%20Next.js%20%7C%20Node-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://github.com/OneEngine-studio)
